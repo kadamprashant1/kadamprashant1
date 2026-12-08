@@ -16,19 +16,18 @@
 <tr>
 <td width="100%">
 
-### Software Engineer Trainee — *Cisco Systems Inc.* 
+### Software Engineer Trainee — **Cisco Systems Inc.**
+
 `2024 – 2025`
 
-Worked on fullstack development using **Python, Streamlit, pyATS, PyTest**. Key contributions:
-- STUBIT: A Python-based automation testing framework for Quality of Service modules in **IOS-XR testing repository**. Shifting to software-based unit testing reduced hardware dependency and reduced test execution time by 41%.
--  Microservices-based tool that detects flaky test cases at the iteration level and quantifies their impact on test coverage and QA reliability.
--  Built a microservices-driven tool to analyze **cyclomatic complexity** of code across GitHub repositories using Streamlit, Docker, Python, Radon, and Jenkins
-- ⚡ Implemented **Redis caching**, improving application response time by **85.57%**
-- 🗄️ Designed and optimized SQL queries for efficient database access
-- 🏗️ Contributed to the development and optimization of a high-performance, data-intensive application
-- 🔄 Created and managed **Jenkins pipelines** for CI/CD automation
-- 🐛 Resolved bugs and authored technical documentation, enhancing code stability and usability
-
+- Developed and maintained Python-based automation tools and internal engineering applications using **Python, Streamlit, pyATS, and PyTest**, supporting testing workflows and improving engineering productivity.
+- Designed and contributed to **STUBIT**, a Python-based automation testing framework for Quality of Service (QoS) modules in the **IOS-XR testing repository**, shifting hardware-dependent testing toward software-based unit testing and reducing test execution time by **41%**.
+- Developed a microservices-based flaky test detection tool to identify unstable test cases at the iteration level and quantify their impact on test coverage and overall QA reliability.
+- Built a microservices-driven code analysis tool using **Python, Streamlit, Radon, Docker, and Jenkins** to evaluate cyclomatic complexity across GitHub repositories, supporting code quality assessment and maintainability.
+- Implemented **Redis caching**, improving application response time by **85.57%** through more efficient data retrieval and reduced redundant processing.
+- Designed and optimized **SQL queries** to improve database access efficiency and support data-intensive application workflows.
+- Created and maintained **Jenkins CI/CD pipelines** to automate build and testing workflows, streamline validation, and improve development efficiency.
+- Troubleshot application issues, resolved software defects, and documented technical workflows to improve application stability and maintainability.
 </td>
 </tr>
 </table>
