@@ -34,10 +34,9 @@
 
 ## 🌟 Open Source Contributions
 
-- 🚀 **Contributed to Open Source Projects** — bug fixes, feature enhancements, documentation improvements, and code optimization across various open-source repositories
-- 🔧 **[curl_cffi](https://github.com/lexiforest/curl_cffi)** — Implemented an `upkeep()` method for `AsyncSession` to support long-running asynchronous sessions ([PR #640](https://github.com/lexiforest/curl_cffi/pull/640))
-- 🏋️ **[Forge Gym Application](https://github.com/kadamprashant1/forge-gym-application)** — Built a full-stack gym management platform to build workout plans, workout tracking, personal video assistent.
-
+- 🚀 **Open Source Development** — Contributed bug fixes, feature enhancements, and code improvements to open-source projects, focusing on maintainability, reliability, and performance.
+- 🔧 **[curl_cffi](https://github.com/lexiforest/curl_cffi)** — Implemented an `upkeep()` method for `AsyncSession` to support long-running asynchronous sessions and improve session lifecycle management ([PR #640](https://github.com/lexiforest/curl_cffi/pull/640)).
+- 🏋️ **[Forge Gym Application](https://github.com/kadamprashant1/forge-gym-application)** — Developed a full-stack gym management platform featuring workout plan creation, workout tracking, and personal video assistance to support structured fitness management.
 <br/>
 
 <div align="center">
