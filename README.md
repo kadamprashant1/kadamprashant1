@@ -20,9 +20,9 @@
 `2024 – 2025`
 
 Worked on fullstack development using **Python, Streamlit, pyATS, PyTest**. Key contributions:
-- 🧰 Building engineer for custom sandbox testing tool for network protocol testing.
-- 🧪 Developed a microservices-based tool to identify flaky test cases and measure their impact on overall test coverage
-- 📊 Built a microservices-driven tool to analyze **cyclomatic complexity** of code across GitHub repositories using Streamlit, Docker, Python, Radon, and Jenkins
+- STUBIT: A Python-based automation testing framework for Quality of Service modules in **IOS-XR testing repository**. Shifting to software-based unit testing reduced hardware dependency and reduced test execution time by 41%.
+-  Microservices-based tool that detects flaky test cases at the iteration level and quantifies their impact on test coverage and QA reliability.
+-  Built a microservices-driven tool to analyze **cyclomatic complexity** of code across GitHub repositories using Streamlit, Docker, Python, Radon, and Jenkins
 - ⚡ Implemented **Redis caching**, improving application response time by **85.57%**
 - 🗄️ Designed and optimized SQL queries for efficient database access
 - 🏗️ Contributed to the development and optimization of a high-performance, data-intensive application
